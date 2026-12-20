@@ -1,0 +1,10 @@
+{
+	"folders": [
+		{
+			"path": "."
+		},
+		{
+			"path": "../STM32CubeWorkspace/STM32Learning"
+		}
+	]
+}
